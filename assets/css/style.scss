@@ -1,0 +1,19 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; }
+  body { background: #121212; color: #d1d5db; }
+  h1, h2, h3, h4, h5, h6, strong, th, dt { color: #f3f4f6; }
+  a, a small { color: #60a5fa; }
+  a:hover, a:focus { color: #93c5fd; }
+  blockquote { color: #d1d5db; border-color: #374151; }
+  hr { background: #374151; }
+  section, th, td, pre, header ul, header li { border-color: #374151; }
+  code, pre { color: #e5e7eb; }
+  pre, .highlight, header ul { background: #1f2937; }
+  header ul a, header ul a strong { color: #d1d5db; }
+  header ul a:hover, header ul a:focus { color: #93c5fd; }
+}
