@@ -1,6 +1,6 @@
 title: Kumpulan Resep
 description: Kumpulan resep masakan dari berbagai sumber di internet.
-theme: jekyll-theme-midnight
+theme: jekyll-theme-minimal
 lang: id
 exclude:
   - README.md
